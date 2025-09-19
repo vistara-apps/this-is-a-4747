@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: hsl(210, 25%, 10%);
+    color: hsl(0, 0%, 95%);
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface rounded-lg shadow-card border border-gray-800;
+  }
+  
+  .btn-primary {
+    @apply bg-primary hover:bg-blue-600 text-white font-medium px-4 py-2 rounded-md transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-gray-700 text-text-primary border border-gray-700 font-medium px-4 py-2 rounded-md transition-colors;
+  }
+  
+  .alert-badge {
+    @apply inline-flex items-center px-2 py-1 rounded-full text-xs font-medium;
+  }
+  
+  .alert-info {
+    @apply alert-badge bg-blue-900 text-blue-300;
+  }
+  
+  .alert-success {
+    @apply alert-badge bg-green-900 text-green-300;
+  }
+  
+  .alert-warning {
+    @apply alert-badge bg-yellow-900 text-yellow-300;
+  }
+  
+  .alert-danger {
+    @apply alert-badge bg-red-900 text-red-300;
+  }
+}
